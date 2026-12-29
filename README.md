@@ -7,11 +7,11 @@
 **A full-stack directory that connects schools with local businesses, nonprofits and government partners, built with Django.**
 4th place of 32 teams, Coding & Programming, FBLA Canada National Leadership Conference 2024, after a live pitch and demo.
 
-[Live demo](https://fbla2024.pythonanywhere.com) · [Report a bug](https://github.com/abtinmbm/FBLA2024/issues)
+[Report a bug](https://github.com/abtinmbm/FBLA2024/issues)
 
 ## Features
 
-- **Self-serve partner management:** school staff add partners, programs and opportunities (internships, volunteering, career programs) through profile and resource-sharing modules, without needing a developer. Seeded with 25+ organizations.
+- **Self-serve partner management:** school staff add partners, programs and opportunities (internships, volunteering, career programs) through profile and resource-sharing modules, without needing a developer. Seeded with 25 sample organizations.
 - **Partner profiles** describing each organization's mission, services and areas of expertise.
 - **Fast search** with Fuse.js fuzzy matching, so typos and partial names still find the right partner.
 - **Rich content editing** with CKEditor 5, and reCAPTCHA on forms.
